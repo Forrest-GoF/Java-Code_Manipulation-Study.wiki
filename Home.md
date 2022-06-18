@@ -1,1 +1,10 @@
-Welcome to the Java-Code-Manipulation-Study wiki!
+## 더 자바, 코드를 조작하는 다양한 방법
+> by 백기선
+
+![img](https://cdn.inflearn.com/public/courses/324184/course_cover/cd411e13-4f2c-4254-b569-76ff8f663a2d/thejava.png)
+
+- JVM 구조를 이해할 수 있습니다.
+- 바이트코드 조작은 무엇인지 어떻게 사용할 수 있는지 학습합니다.
+- 리플렉션이 무엇인지 어떻게 사용할 수 있는지 학습합니다.
+- 프록시가 무엇이며 어떻게 사용할 수 있는지 학습합니다.
+- 애노테이션 프로세서가 무엇인지 어떻게 사용할 수 있는지 학습합니다.
